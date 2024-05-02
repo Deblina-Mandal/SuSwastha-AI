@@ -1,0 +1,8 @@
+.desc-text:before {
+    content: "•"; /* Use the bullet character */
+    color: orange; /* Set the color */
+    display: inline-block;
+    width: 1em; /* Adjust size as needed */
+    margin-left: -1em; /* Align bullet with the list item */
+  }
+

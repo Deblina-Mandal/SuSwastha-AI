@@ -22,6 +22,8 @@ import Rooms from "./pages/Rooms/Rooms";
 import Contact from "./pages/ContactUs/Contact";
 import Error from "./components/404NotFound/Error";
 import DoctorProfile from "./pages/Doctor/DoctorProfile";
+import BMICalculator from "./pages/BMICalculator/BMICalculator";
+
 
 function App() {
   return (
@@ -46,6 +48,7 @@ function App() {
         <Route path="/prediction/braintumor" element={<Braintumer />} />
         <Route path="/prediction/pneumonia" element={<Pneumonia />} />
         <Route path="/prediction/cancer" element={<Cancer />} />
+        <Route path="/bmi-calculator" element={<BMICalculator />} />
         <Route path="*" element={<Error />} />
       </Routes>
       <Footer />
