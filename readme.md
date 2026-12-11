@@ -20,9 +20,14 @@
 <br/>
 <br/>
 
-<p align="center">   \<img src="assets/[suswastha-home.webp](https://drive.google.com/file/d/1JMKgRTVG6onD6CMWYZP8uSWe7feK9ZPe/view?usp=drivesdk)" alt="SuSwastha AI Homepage featuring Sophia, the 3D AI Health Assistant" width="100%"/> \</p>
+<p align="center">   
+  <img src="assets/[suswastha-home.webp](https://drive.google.com/file/d/1JMKgRTVG6onD6CMWYZP8uSWe7feK9ZPe/view?usp=drivesdk)" alt="SuSwastha AI Homepage featuring Sophia, the 3D AI Health Assistant" width="100%"/> 
+</p>
 
-<p align="center">   \<strong>Empowering Healthcare with AI\</strong>   \<br/>   An intelligent healthcare platform designed to make health information, assistance, and healthcare services more accessible.   \
+<p align="center">   
+  <strong>Empowering Healthcare with AI\</strong>   
+  <br/>   
+  An intelligent healthcare platform designed to make health information, assistance, and healthcare services more accessible.   \
 <br/>
 <br/>   
 <a href="[https://doctor-ai-frontend.vercel.app/](https://doctor-ai-frontend.vercel.app/)">Live Demo\</a> \</p>
