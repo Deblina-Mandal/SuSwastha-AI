@@ -34,7 +34,7 @@ SuSwastha AI is an AI-powered healthcare platform that brings together intellige
 ## Key Features
 
 ### 1. Sophia – 3D AI Health Assistant
-[]
+[(https://drive.google.com/file/d/1JMKgRTVG6onD6CMWYZP8uSWe7feK9ZPe/view?usp=drivesdk)]
 
 - Interactive 3D virtual assistant for engaging health-related conversations.
 - Voice and text-based interactions.
