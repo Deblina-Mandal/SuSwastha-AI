@@ -20,9 +20,12 @@
 <br/>
 <br/>
 
-\<p align="center">   \<img src="assets/suswastha-home.webp" alt="SuSwastha AI Homepage featuring Sophia, the 3D AI Health Assistant" width="100%"/> \</p>
+<p align="center">   \<img src="assets/suswastha-home.webp" alt="SuSwastha AI Homepage featuring Sophia, the 3D AI Health Assistant" width="100%"/> \</p>
 
-\<p align="center">   \<strong>Empowering Healthcare with AI\</strong>   \<br/>   An intelligent healthcare platform designed to make health information, assistance, and healthcare services more accessible.   \<br/>\<br/>   \<a href="[https://doctor-ai-frontend.vercel.app/](https://doctor-ai-frontend.vercel.app/)">Live Demo\</a> \</p>
+<p align="center">   \<strong>Empowering Healthcare with AI\</strong>   \<br/>   An intelligent healthcare platform designed to make health information, assistance, and healthcare services more accessible.   \
+<br/>
+<br/>   
+<a href="[https://doctor-ai-frontend.vercel.app/](https://doctor-ai-frontend.vercel.app/)">Live Demo\</a> \</p>
 
 ## About the Project
 
@@ -31,6 +34,7 @@ SuSwastha AI is an AI-powered healthcare platform that brings together intellige
 ## Key Features
 
 ### 1. Sophia – 3D AI Health Assistant
+[]
 
 - Interactive 3D virtual assistant for engaging health-related conversations.
 - Voice and text-based interactions.
